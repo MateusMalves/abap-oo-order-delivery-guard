@@ -1,0 +1,1 @@
+{"dependencies":[],"global":{"files":"/src/**/*.*","skipGeneratedFunctionGroups":true,"skipGeneratedGatewayClasses":true,"skipGeneratedPersistentClasses":true},"rules":{"check_syntax":false,"parser_error":true,"unknown_types":false},"syntax":{"errorNamespace":"^(Z|Y|L)","globalConstants":[],"globalMacros":[],"version":"v754"}}
